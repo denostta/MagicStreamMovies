@@ -1,0 +1,64 @@
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# IDE / Editor
+# ==========================================
+.vscode/
+.idea/
+*.swp
+
+# ==========================================
+# Go Backend (Server/myapp)
+# ==========================================
+
+# Compiled binaries
+Server/*.exe
+Server/*.exe~
+Server/*.dll
+Server/*.so
+Server/*.dylib
+
+# Build folders
+Server/bin/
+Server/build/
+
+# Go test binary
+*.test
+
+# Coverage files
+coverage.out
+
+# Logs
+*.log
+
+# Environment variables
+Server/.env
+Server/MagicStreamMoviesServer/.env
+
+# Temporary files
+tmp/
+
+# ==========================================
+# React Frontend (client)
+# ==========================================
+
+client/node_modules/
+client/build/
+client/dist/
+
+# React environment files
+client/.env
+
+# npm / yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# Optional: Ignore Mongo local data (if any)
+# ==========================================
+data/
